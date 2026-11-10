@@ -11,5 +11,5 @@ Tot slot heb ik de studenten begeleid bij het forken van de repository van de ni
 - [Celeste](https://github.com/celeste0012/all-human-accessible-website/issues/6#issuecomment-6288746222) 
 - [Aliya](https://github.com/AliyaHarding/all-human-accessible-website/issues/2) 
 
-## Reflectie
+### Reflectie
 Ik vond het erg leuk om de eerstejaars te helpen en zelf weer even de basis van webtoegankelijkheid op te frissen. Het was goed om weer stil te staan bij waarom toegankelijkheid op het web zo belangrijk is. De begeleiding ging naar mijn gevoel goed en ik kon de studenten helpen met hun vragen en taken. Daarnaast vond ik het interessant om te zien hoeveel verschil er in niveau is tussen de studenten. Sommige studenten zijn al erg goed in coderen, terwijl anderen het nog lastig vinden om bijvoorbeeld een repository te forken. Hierdoor merkte ik dat het belangrijk is om mijn begeleiding aan te passen aan het niveau en de behoeften van iedere student.
